@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1 class="my-4">Gestión de Ubicaciones</h1>
+    <div class="card shadow-sm p-4 mt-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2>Lista de Ubicaciones</h2>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#ubicacionModal" id="add-ubicacion-btn">
+                <i class="fas fa-plus me-2"></i>Agregar Ubicación
+            </button>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-striped" id="lista-ubicaciones">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre de Ubicación</th>
+                        <th>Dirección</th>
+                        <th>Descripción</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </div>
+{% endblock %}
+
+{% include 'modals.html' %}

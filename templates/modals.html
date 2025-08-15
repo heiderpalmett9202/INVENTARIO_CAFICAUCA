@@ -1,0 +1,67 @@
+<div class="modal fade" id="responsableModal" tabindex="-1" aria-labelledby="responsableModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="responsableModalLabel"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="responsableForm">
+                    <input type="hidden" id="responsable-id">
+                    <div class="mb-3">
+                        <label for="responsable-nombre" class="form-label">Nombre Completo</label>
+                        <input type="text" class="form-control" id="responsable-nombre" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="responsable-documento" class="form-label">Documento</label>
+                        <input type="text" class="form-control" id="responsable-documento">
+                    </div>
+                    <div class="mb-3">
+                        <label for="responsable-telefono" class="form-label">Teléfono</label>
+                        <input type="tel" class="form-control" id="responsable-telefono">
+                    </div>
+                    <div class="mb-3">
+                        <label for="responsable-email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="responsable-email">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button type="submit" form="responsableForm" class="btn btn-primary">Guardar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="ubicacionModal" tabindex="-1" aria-labelledby="ubicacionModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="ubicacionModalLabel"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="ubicacionForm">
+                    <input type="hidden" id="ubicacion-id">
+                    <div class="mb-3">
+                        <label for="ubicacion-nombre" class="form-label">Nombre de Ubicación</label>
+                        <input type="text" class="form-control" id="ubicacion-nombre" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="ubicacion-direccion" class="form-label">Dirección</label>
+                        <input type="text" class="form-control" id="ubicacion-direccion">
+                    </div>
+                    <div class="mb-3">
+                        <label for="ubicacion-descripcion" class="form-label">Descripción</label>
+                        <input type="text" class="form-control" id="ubicacion-descripcion">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button type="submit" form="ubicacionForm" class="btn btn-primary">Guardar</button>
+            </div>
+        </div>
+    </div>
+</div>
